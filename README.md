@@ -88,6 +88,7 @@ as ties.
 ## Run it
 
 ```bash
+git clone https://github.com/Rajde13/Transformer-X-Ray.git && cd Transformer-X-Ray
 pip install -r requirements.txt
 python -m pytest tests                       # model tests
 python train.py --run base                   # trains and writes runs/base/

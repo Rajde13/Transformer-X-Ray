@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
 export const PAPER_URL = "https://arxiv.org/abs/1706.03762";
+export const REPO_URL = "https://github.com/Rajde13/Transformer-X-Ray";
 
 /** A banner over a bar that retracts on the way down and returns on the way up. */
 export function SiteNav() {
@@ -37,6 +38,9 @@ export function SiteNav() {
           <li>
             <a href={PAPER_URL}>The paper</a>
           </li>
+          <li>
+            <a href={REPO_URL}>Source</a>
+          </li>
         </ul>
         <Link to="/explore?s=Ein%20Mann%20f%C3%A4hrt%20Fahrrad." className="btn btn--secondary btn--small">
           Open the X-Ray
@@ -60,6 +64,9 @@ export function SiteFooter() {
           </li>
           <li>
             <a href={PAPER_URL}>Attention Is All You Need</a>
+          </li>
+          <li>
+            <a href={REPO_URL}>Source code on GitHub</a>
           </li>
         </ul>
         <p className="mast__note">A Transformer written from the paper in PyTorch and trained on Multi30k, German to English.</p>
