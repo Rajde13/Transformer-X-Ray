@@ -26,7 +26,7 @@ from model.xray import load_model, positional_table, trace_sentence  # noqa: E40
 
 torch.set_num_threads(max(1, (os.cpu_count() or 2) // 2))
 
-# On Lambda (the public deployment) the interactive API docs are switched off.
+# When hosted publicly the interactive API docs are switched off.
 _public = bool(os.environ.get("AWS_LAMBDA_FUNCTION_NAME"))
 app = FastAPI(
     title="Transformer X-Ray",

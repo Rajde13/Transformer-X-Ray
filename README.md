@@ -4,7 +4,7 @@ A Transformer written from *Attention Is All You Need* (Vaswani et al., 2017) in
 trained to translate German to English, with an interactive visualizer that opens up every
 attention head, the positional encodings and the beam search.
 
-**Live demo: [main.d2tjl90ztqg944.amplifyapp.com](https://main.d2tjl90ztqg944.amplifyapp.com)**
+**Live demo: [transformer-xray.amplify.app](https://transformer-xray.amplify.app)**
 (the first sentence after a quiet spell takes a few seconds while the model server wakes up).
 
 - **No shortcuts in the model.** Scaled dot-product attention, multi-head attention, sinusoidal
@@ -104,7 +104,7 @@ cd web && npm install && npm run dev         # site at http://localhost:5173 (te
 Without the API running, the site still works on the six bundled example sentences; typing a new
 sentence needs the API.
 
-To serve the built site and the API from one process, as the deployed version does:
+To serve the built site and the API from one process:
 
 ```bash
 cd web && npm run build && cd ..
