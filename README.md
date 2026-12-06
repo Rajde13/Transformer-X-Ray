@@ -4,6 +4,9 @@ A Transformer written from *Attention Is All You Need* (Vaswani et al., 2017) in
 trained to translate German to English, with an interactive visualizer that opens up every
 attention head, the positional encodings and the beam search.
 
+**Live demo: [main.d2tjl90ztqg944.amplifyapp.com](https://main.d2tjl90ztqg944.amplifyapp.com)**
+(the first sentence after a quiet spell takes a few seconds while the model server wakes up).
+
 - **No shortcuts in the model.** Scaled dot-product attention, multi-head attention, sinusoidal
   positions, post-LayerNorm residual blocks, tied embeddings, the Noam learning-rate schedule,
   label smoothing and beam search with a length penalty are all written by hand

@@ -2,6 +2,9 @@ import { useEffect, useState } from "react";
 import type { Example, Kind, Positional, RunMetrics, RunRecord, Trace, HistoryPoint } from "./types";
 
 const DATA = "/data";
+/** Where the model API lives. Empty means the same site (local dev, single-server mode);
+ *  a hosted build sets VITE_API_BASE to the API's own URL. */
+const API_BASE = (import.meta.env.VITE_API_BASE ?? "").replace(/\/$/, "");
 
 const cache = new Map<string, Promise<unknown>>();
 
@@ -33,7 +36,7 @@ export async function loadTrace(text: string, beam: number): Promise<Trace> {
   if (ex && beam === 4) return loadExampleTrace(ex.id);
   const key = `live:${beam}:${text}`;
   if (!cache.has(key)) {
-    const p = fetch("/api/translate", {
+    const p = fetch(`${API_BASE}/api/translate`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ text, beam_size: beam }),
